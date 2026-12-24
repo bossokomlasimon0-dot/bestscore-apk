@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.7.1",
+  "versionCode": 11,
+  "versionName": "1.7.2",
   "apkUrl": "https://github.com/bossokomlasimon0-dot/bestscore-apk/releases/latest/download/Bestscore.apk",
-  "notes": "Logos des modèles IA : logo d'origine automatique depuis le nom, le fournisseur ou le modèle, nom clair, initiales en secours. Aperçu dans l'Admin avant publication."
+  "notes": "Passerelle IA gratuite : Gemma, Gemini, DeepSeek, GPT-OSS, Mistral, Nemotron gratuits en Auto, payants séparés avec confirmation, bascule gratuit. Whisper/garde retirés, Admin séparée seulement, résultats dédupliqués."
 }

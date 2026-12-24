@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7.0",
+  "versionCode": 10,
+  "versionName": "1.7.1",
   "apkUrl": "https://github.com/bossokomlasimon0-dot/bestscore-apk/releases/latest/download/Bestscore.apk",
-  "notes": "Proxy IA serveur : les utilisateurs connectés à Bestscore utilisent les modèles publiés sans compte fournisseur ni clé visible. Allocation partagée limitée, Bestscore IA local en relais."
+  "notes": "Logos des modèles IA : logo d'origine automatique depuis le nom, le fournisseur ou le modèle, nom clair, initiales en secours. Aperçu dans l'Admin avant publication."
 }

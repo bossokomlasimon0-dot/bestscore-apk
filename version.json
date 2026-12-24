@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5.0",
+  "versionCode": 7,
+  "versionName": "1.6.0",
   "apkUrl": "https://github.com/bossokomlasimon0-dot/bestscore-apk/releases/latest/download/Bestscore.apk",
-  "notes": "Modèles épurés, import + photos vidéos liens texte, galerie corrigée."
+  "notes": "Discussion IA : salutation, grande saisie, Auto ou modèles au choix, Réflexion, Rechercher, photo, album, document, lien, conclusion générale."
 }

@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.7.2",
+  "versionCode": 12,
+  "versionName": "1.8.0",
   "apkUrl": "https://github.com/bossokomlasimon0-dot/bestscore-apk/releases/latest/download/Bestscore.apk",
-  "notes": "Passerelle IA gratuite : Gemma, Gemini, DeepSeek, GPT-OSS, Mistral, Nemotron gratuits en Auto, payants séparés avec confirmation, bascule gratuit. Whisper/garde retirés, Admin séparée seulement, résultats dédupliqués."
+  "notes": "Bookmakers 1xBet, Melbet, bet365, Betway, 1win, Megapari, Betwinner : cartes logo + nom, liens à ouvrir, choix avant pronostic, cotes par capture/texte/lien, scores ESPN en sources. Aucun contournement VPN."
 }

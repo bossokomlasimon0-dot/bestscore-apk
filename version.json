@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6.0",
+  "versionCode": 8,
+  "versionName": "1.6.1",
   "apkUrl": "https://github.com/bossokomlasimon0-dot/bestscore-apk/releases/latest/download/Bestscore.apk",
-  "notes": "Discussion IA : salutation, grande saisie, Auto ou modèles au choix, Réflexion, Rechercher, photo, album, document, lien, conclusion générale."
+  "notes": "Correction : icône réparée, fiche match épurée sans cartes vides, modèles indisponibles sans blocage (Bestscore IA local prend le relais, aucun compte demandé)."
 }

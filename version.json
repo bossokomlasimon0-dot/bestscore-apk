@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.10.0",
+  "versionCode": 16,
+  "versionName": "1.12.0",
   "apkUrl": "https://github.com/bossokomlasimon0-dot/bestscore-apk/releases/latest/download/Bestscore.apk",
-  "notes": "Stockage Google Drive gratuit du compte admin, Firebase Spark Auth Firestore media_files, dossiers Application, import images vidéos audios PDF reprenable, visibilité privé membres public. Aucune carte."
+  "notes": "Analyse MT/FT : fiches mi-temps et fin de match séparées, distribution des scores, xG par période, marchés dérivés pair/impair, convertisseur score vers marchés larges, simulateur de couverture, historique prédiction contre résultat avec ROI. Aucun gain garanti, 18+."
 }

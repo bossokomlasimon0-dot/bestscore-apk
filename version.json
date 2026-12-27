@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.13.0",
+  "versionCode": 18,
+  "versionName": "1.14.0",
   "apkUrl": "https://github.com/bossokomlasimon0-dot/bestscore-apk/releases/latest/download/Bestscore.apk",
-  "notes": "IA fiables : calculs Bestscore locaux toujours en premier, IA externes validées en complément, délais courts, bascule gratuit, aucun gain garanti, 18+."
+  "notes": "Import photos/vidéos réparé (aperçu immédiat), analyse automatique sans saisir de cotes (xG calculé, cote juste + seuil 1xBet), Admin Ajouter IA/API bien visible. Aucun gain garanti, 18+."
 }

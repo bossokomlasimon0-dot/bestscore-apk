@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "1.15.0",
+  "versionCode": 20,
+  "versionName": "1.16.0",
   "apkUrl": "https://github.com/bossokomlasimon0-dot/bestscore-apk/releases/latest/download/Bestscore.apk",
-  "notes": "Discussion captures : modèles IA visibles et cochables, toutes les cotes lisibles extraites (score exact, cartons jaunes/rouges, totaux, corners, fautes, tirs), tableau corrigeable, probabilités calculées, marché exact + cote exacte à prendre. Aucun gain garanti, 18+."
+  "notes": "Import JSON admin + analyse multi-IA : matchs importés visibles communauté, filtres pays/championnat/date, comparateur IA, contributions amis. Aucun gain garanti, 18+."
 }

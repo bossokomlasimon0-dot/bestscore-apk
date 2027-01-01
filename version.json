@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.16.0",
+  "versionCode": 21,
+  "versionName": "1.17.0",
   "apkUrl": "https://github.com/bossokomlasimon0-dot/bestscore-apk/releases/latest/download/Bestscore.apk",
-  "notes": "Import JSON admin + analyse multi-IA : matchs importés visibles communauté, filtres pays/championnat/date, comparateur IA, contributions amis. Aucun gain garanti, 18+."
+  "notes": "Sources pronostics WinDrawWin, Forebet, xG Stat, FootyStats et SoccerSTATS regroupées : liens officiels, import manuel, comparaison IA, API FootyStats officielle à configurer. Aucun scraping, aucun 85 % garanti, 18+."
 }
